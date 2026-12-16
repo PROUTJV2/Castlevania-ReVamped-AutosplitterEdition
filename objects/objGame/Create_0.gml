@@ -123,5 +123,4 @@ ds_map_replace(global.savedata,"corpse run",0)
 ds_map_replace(global.savedata,"corpse room",rmInit)
 ds_map_replace(global.savedata,"corpse x",0)
 ds_map_replace(global.savedata,"corpse y",0)
-
 area_tracker = 99 //set to an impossible area so saves / new game tells you the area name

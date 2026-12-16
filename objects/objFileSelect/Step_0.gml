@@ -45,8 +45,7 @@ if kAccept	//&& can_load //load or new game or go to a menu
 	if selection = 0 && simon0_new
 		{ 
 			room_goto(rmNewGame) 
-			global.fileselect = 0 
-			livesplit_controller.ls_send("startorsplit")
+			global.fileselect = 0
 		}
 	if selection = 0 && !simon0_new
 		{ room_goto(rmLoadGame) global.fileselect = 0 }
@@ -54,8 +53,7 @@ if kAccept	//&& can_load //load or new game or go to a menu
 	if selection = 1 && simon1_new
 		{ 
 			room_goto(rmNewGame) 
-			global.fileselect = 1 
-			livesplit_controller.ls_send("startorsplit")
+			global.fileselect = 1
 		}
 	if selection = 1 && !simon1_new
 		{ room_goto(rmLoadGame) global.fileselect = 1 }
@@ -63,8 +61,7 @@ if kAccept	//&& can_load //load or new game or go to a menu
 	if selection = 2 && simon2_new
 		{ 
 			room_goto(rmNewGame) 
-			global.fileselect = 2 
-			livesplit_controller.ls_send("startorsplit")
+			global.fileselect = 2
 		}
 	if selection = 2 && !simon2_new
 		{ room_goto(rmLoadGame) global.fileselect = 2 }
