@@ -36,6 +36,7 @@ function load_game()
 	global.hours = ds_map_find_value(global.savedata,"hours")
 	global.minutes = ds_map_find_value(global.savedata,"minutes")
 	global.seconds = ds_map_find_value(global.savedata,"seconds")
+	global.as_igt = 3600 * global.hours + 60 * global.minutes + global.seconds
 
 	global.save_x = ds_map_find_value(global.savedata,"save_x")
 	global.save_y = ds_map_find_value(global.savedata,"save_y")
