@@ -1,9 +1,9 @@
 {
-  "$GMProject":"",
+  "$GMProject":"v1",
   "%Name":"Castlevania ReVamped Open Source Edition",
   "AudioGroups":[
-    {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
-    {"$GMAudioGroup":"","%Name":"music","name":"music","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"music","exportDir":"","name":"music","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
   "configs":{
     "children":[],
@@ -177,6 +177,7 @@
     {"$GMFolder":"","%Name":"Quick Functions","folderPath":"folders/Scribble/Quick Functions.yy","name":"Quick Functions","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Superfonts","folderPath":"folders/Scribble/Superfonts.yy","name":"Superfonts","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
+  "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"controllerblacklist.csv","CopyToMask":-1,"filePath":"datafiles","name":"controllerblacklist.csv","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"controllertypes.csv","CopyToMask":-1,"filePath":"datafiles","name":"controllertypes.csv","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
@@ -187,7 +188,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.6.2.162",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"Castlevania ReVamped Open Source Edition",
   "resources":[
@@ -198,6 +199,7 @@
     {"id":{"name":"_objEnemyBulletDUMMY","path":"objects/_objEnemyBulletDUMMY/_objEnemyBulletDUMMY.yy",},},
     {"id":{"name":"_objEnemyDUMMY","path":"objects/_objEnemyDUMMY/_objEnemyDUMMY.yy",},},
     {"id":{"name":"input_controller_object","path":"objects/input_controller_object/input_controller_object.yy",},},
+    {"id":{"name":"livesplit_controller","path":"objects/livesplit_controller/livesplit_controller.yy",},},
     {"id":{"name":"obj_OLDTVFilter_BW","path":"objects/obj_OLDTVFilter_BW/obj_OLDTVFilter_BW.yy",},},
     {"id":{"name":"obj_OLDTVFilter_Composite","path":"objects/obj_OLDTVFilter_Composite/obj_OLDTVFilter_Composite.yy",},},
     {"id":{"name":"obj_OLDTVFilter_Logo","path":"objects/obj_OLDTVFilter_Logo/obj_OLDTVFilter_Logo.yy",},},

@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"sprHUDSubweapons",
   "bboxMode":0,
   "bbox_bottom":31,
@@ -12,15 +12,15 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"81a79f28-02d7-467a-8bda-2333b37c625e","name":"81a79f28-02d7-467a-8bda-2333b37c625e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"69ceb64e-39b6-4707-b5d1-e3e3f8fd9020","name":"69ceb64e-39b6-4707-b5d1-e3e3f8fd9020","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"d8880eae-9e69-476f-b70b-86629ee5a66a","name":"d8880eae-9e69-476f-b70b-86629ee5a66a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"cd212a02-0d57-4249-8074-59bbf54fa2be","name":"cd212a02-0d57-4249-8074-59bbf54fa2be","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"54ab1ca6-b351-4422-b246-09d446e04f17","name":"54ab1ca6-b351-4422-b246-09d446e04f17","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"9d91f28e-93e8-42f0-8d34-0c2c33434e71","name":"9d91f28e-93e8-42f0-8d34-0c2c33434e71","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"c8ed4aa0-0cfc-44b3-828e-bd1bd69aae03","name":"c8ed4aa0-0cfc-44b3-828e-bd1bd69aae03","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"9018863f-7ac3-47ed-9819-2bafa03ab82f","name":"9018863f-7ac3-47ed-9819-2bafa03ab82f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"eb9314f8-268c-4ff8-9927-c1012baf27e6","name":"eb9314f8-268c-4ff8-9927-c1012baf27e6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"81a79f28-02d7-467a-8bda-2333b37c625e","name":"81a79f28-02d7-467a-8bda-2333b37c625e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"69ceb64e-39b6-4707-b5d1-e3e3f8fd9020","name":"69ceb64e-39b6-4707-b5d1-e3e3f8fd9020","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d8880eae-9e69-476f-b70b-86629ee5a66a","name":"d8880eae-9e69-476f-b70b-86629ee5a66a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"cd212a02-0d57-4249-8074-59bbf54fa2be","name":"cd212a02-0d57-4249-8074-59bbf54fa2be","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"54ab1ca6-b351-4422-b246-09d446e04f17","name":"54ab1ca6-b351-4422-b246-09d446e04f17","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9d91f28e-93e8-42f0-8d34-0c2c33434e71","name":"9d91f28e-93e8-42f0-8d34-0c2c33434e71","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"c8ed4aa0-0cfc-44b3-828e-bd1bd69aae03","name":"c8ed4aa0-0cfc-44b3-828e-bd1bd69aae03","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"9018863f-7ac3-47ed-9819-2bafa03ab82f","name":"9018863f-7ac3-47ed-9819-2bafa03ab82f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"eb9314f8-268c-4ff8-9927-c1012baf27e6","name":"eb9314f8-268c-4ff8-9927-c1012baf27e6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -40,7 +40,7 @@
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"sprHUDSubweapons",
     "autoRecord":true,
     "backdropHeight":768,
@@ -76,33 +76,15 @@
     "timeUnits":1,
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"81a79f28-02d7-467a-8bda-2333b37c625e","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"cead0065-c5bf-46bd-837c-1d427d41c19a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"69ceb64e-39b6-4707-b5d1-e3e3f8fd9020","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"a2241c0f-68b1-4a3a-be13-836e5560780c","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d8880eae-9e69-476f-b70b-86629ee5a66a","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"b333d4fa-29cc-4c0a-80cb-a5e07ccf94aa","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"cd212a02-0d57-4249-8074-59bbf54fa2be","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"4e07d278-dcff-495d-962b-cd1d2c75e4ed","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"54ab1ca6-b351-4422-b246-09d446e04f17","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"5621164f-731d-4063-b742-0d20b63a9f28","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9d91f28e-93e8-42f0-8d34-0c2c33434e71","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"ec8c4930-1134-4c7e-8d20-3517988d2c3e","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"c8ed4aa0-0cfc-44b3-828e-bd1bd69aae03","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"16155696-f92e-4d37-b80a-6a711078493a","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"9018863f-7ac3-47ed-9819-2bafa03ab82f","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"798039bb-c2b5-4d0f-891f-04bcd55a40e6","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"eb9314f8-268c-4ff8-9927-c1012baf27e6","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"2f72e1df-196d-475a-97ff-0c1cb381626e","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"81a79f28-02d7-467a-8bda-2333b37c625e","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"cead0065-c5bf-46bd-837c-1d427d41c19a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"69ceb64e-39b6-4707-b5d1-e3e3f8fd9020","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"a2241c0f-68b1-4a3a-be13-836e5560780c","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"d8880eae-9e69-476f-b70b-86629ee5a66a","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"b333d4fa-29cc-4c0a-80cb-a5e07ccf94aa","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"cd212a02-0d57-4249-8074-59bbf54fa2be","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"4e07d278-dcff-495d-962b-cd1d2c75e4ed","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"54ab1ca6-b351-4422-b246-09d446e04f17","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"5621164f-731d-4063-b742-0d20b63a9f28","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"9d91f28e-93e8-42f0-8d34-0c2c33434e71","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"ec8c4930-1134-4c7e-8d20-3517988d2c3e","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"c8ed4aa0-0cfc-44b3-828e-bd1bd69aae03","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"16155696-f92e-4d37-b80a-6a711078493a","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"9018863f-7ac3-47ed-9819-2bafa03ab82f","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"798039bb-c2b5-4d0f-891f-04bcd55a40e6","IsCreationKey":false,"Key":7.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"eb9314f8-268c-4ff8-9927-c1012baf27e6","path":"sprites/sprHUDSubweapons/sprHUDSubweapons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"2f72e1df-196d-475a-97ff-0c1cb381626e","IsCreationKey":false,"Key":8.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

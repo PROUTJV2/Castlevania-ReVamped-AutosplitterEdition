@@ -163,6 +163,7 @@
     {"name":"scribble_fallback_font","order":12,"path":"fonts/scribble_fallback_font/scribble_fallback_font.yy",},
     {"name":"_objEnemyBulletDUMMY","order":2,"path":"objects/_objEnemyBulletDUMMY/_objEnemyBulletDUMMY.yy",},
     {"name":"input_controller_object","order":29,"path":"objects/input_controller_object/input_controller_object.yy",},
+    {"name":"livesplit_controller","order":20,"path":"objects/livesplit_controller/livesplit_controller.yy",},
     {"name":"obj_OLDTVFilter_Composite","order":1,"path":"objects/obj_OLDTVFilter_Composite/obj_OLDTVFilter_Composite.yy",},
     {"name":"obj_OLDTVFilter_Logo","order":2,"path":"objects/obj_OLDTVFilter_Logo/obj_OLDTVFilter_Logo.yy",},
     {"name":"obj_OLDTVFilter_PresetBase","order":3,"path":"objects/obj_OLDTVFilter_PresetBase/obj_OLDTVFilter_PresetBase.yy",},
