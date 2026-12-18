@@ -7,8 +7,10 @@ bitsound(sndPickupHeart)
 
 if !global.boss_rush
 {
-	if selection = 1
+	if selection = 1{
+		livesplit_controller.ls_send("reset")
 		title_screen()
+	}
 	else
 		with( instance_create_depth(x,y,0,objPauseMenu) )
 		{

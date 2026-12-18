@@ -12,6 +12,7 @@ if instance_number(objSimon) > 0 && !global.boss_rush
 		global.minutes = 0
 		global.hours += 1
 	}
+	global.as_igt = 3600 * global.hours + 60 * global.minutes + global.seconds
 }
 
 if instance_number(objSimon) > 0 && room != bosBossRush0 && global.boss_rush && instance_number(objEndingShutters) == 0
